@@ -1,1 +1,4 @@
 Avantika University Website Dashboard
+SoE- School of engineering
+-> computer science and engineering
+-> BCA
